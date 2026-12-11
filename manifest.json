@@ -1,7 +1,7 @@
 {
-  "version": "1.2.0",
-  "downloadUrl": "https://github.com/pk52s26pn7-arch/alice-desktop-pet/releases/download/v1.2.0/AliceDesktopPet-win-x64.zip",
-  "sha256": "28548110e19b00120113e853496385a51f8836954697d6242b6f63b067438bc5",
-  "releaseNotes": "小銀學會陪你工作和聊天了：你打鍵盤時她會出現在工作畫面上陪你、輕輕搖晃打氣，連續打字太久會提醒你休息（她只知道你在打字，絕不記錄你打什麼）；她也會更穩地待在所有視窗最上層。另外新增桌面聊天：右鍵選「跟她聊天」，貼上你在 Google AI Studio 免費申請的 Gemini 金鑰，就能在桌面上跟她真的對話。",
+  "version": "1.2.1",
+  "downloadUrl": "https://github.com/pk52s26pn7-arch/alice-desktop-pet/releases/download/v1.2.1/AliceDesktopPet-win-x64.zip",
+  "sha256": "0b693d992756e5104f25a6aa424f18534713f0fcabd3595a9d994b2d475c6946",
+  "releaseNotes": "小銀的右鍵選單變可愛了：對她按右鍵會打開「小銀的指揮台」——深藍＋金色的緊湊圓角面板，有她的頭像、藥丸開關和大小選擇，摸摸頭、聊天、打字陪伴、檢查更新都在裡面，功能跟以前完全一樣。設定 Gemini 金鑰的視窗也換成同樣的可愛風格。",
   "content": []
 }
