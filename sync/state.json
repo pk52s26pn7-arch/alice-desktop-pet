@@ -1,10 +1,10 @@
 {
   "version": 1,
   "level": 14,
-  "outfitId": "pajama",
-  "outfitName": "星星睡衣",
+  "outfitId": "black",
+  "outfitName": "暗夜戰術服",
   "accessoryId": null,
   "accessoryName": null,
-  "updatedAt": "2026-12-11T13:47:15.760Z",
-  "imageSha256": "34fa569cb13b4143b3d5ba974eb911078bc4047692ac7decb7bc631d3ea8d26d"
+  "updatedAt": "2026-12-11T14:39:52.754Z",
+  "imageSha256": "f631292284118b183c07dbe0fd29aa227d34554ed080ee3e8a259004560ce21c"
 }
