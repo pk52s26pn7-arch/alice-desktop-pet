@@ -1,10 +1,10 @@
 {
   "version": 1,
   "level": 13,
-  "outfitId": "black",
-  "outfitName": "暗夜戰術服",
-  "accessoryId": "epaulette",
-  "accessoryName": "金穗肩章",
-  "updatedAt": "2026-12-11T13:10:37.242Z",
-  "imageSha256": "63bbfbf68f02ac6c7e3520058c48d890363e1789f5bd3f04c79663ad09eaee8f"
+  "outfitId": "navy",
+  "outfitName": "深藍軍裝",
+  "accessoryId": null,
+  "accessoryName": null,
+  "updatedAt": "2026-12-11T13:15:42.965Z",
+  "imageSha256": "62090e6a88eab2d1b5150841f6a72d222d515583db220bcccca4b0985a067304"
 }
