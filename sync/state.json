@@ -1,10 +1,10 @@
 {
   "version": 1,
   "level": 14,
-  "outfitId": "red",
-  "outfitName": "緋紅慶典裝",
+  "outfitId": "pajama",
+  "outfitName": "星星睡衣",
   "accessoryId": null,
   "accessoryName": null,
-  "updatedAt": "2026-12-11T13:43:37.222Z",
-  "imageSha256": "b99e9a616646748413dcb69eda7345c2099727404cdd635924afcf42299c785e"
+  "updatedAt": "2026-12-11T13:47:00.510Z",
+  "imageSha256": "c45f4aed42c720c9f56e1f36d16f5db35771358312cbd991f04b36ecf983d77a"
 }
