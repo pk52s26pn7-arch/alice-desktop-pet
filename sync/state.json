@@ -1,10 +1,10 @@
 {
   "version": 1,
   "level": 14,
-  "outfitId": "navy",
-  "outfitName": "深藍軍裝",
+  "outfitId": "officer",
+  "outfitName": "尉官制服",
   "accessoryId": null,
   "accessoryName": null,
-  "updatedAt": "2026-12-11T13:26:09.057Z",
-  "imageSha256": "62090e6a88eab2d1b5150841f6a72d222d515583db220bcccca4b0985a067304"
+  "updatedAt": "2026-12-11T13:29:13.282Z",
+  "imageSha256": "ea2a4d4defc57640a26ee1ee25ece62739158c1e9b4d0fde4c68716d35072594"
 }
