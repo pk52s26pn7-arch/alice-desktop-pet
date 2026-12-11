@@ -1,7 +1,7 @@
 {
-  "version": "1.3.0",
-  "downloadUrl": "https://github.com/pk52s26pn7-arch/alice-desktop-pet/releases/download/v1.3.0/AliceDesktopPet-win-x64.zip",
-  "sha256": "1bcf83f21f99b31b776f542bf9f2d15c0972e53cf0b823db8355a998d166d8d9",
-  "releaseNotes": "桌面小銀跟房間連起來了：在「小銀的空間」換衣服、戴配件或升級，桌面上的她大約一分鐘內就會換成同一套造型，也可以從指揮台按「立即同步」馬上換。指揮台和聊天視窗會顯示她的等級與穿著，聊天時她也知道自己穿什麼。第一次使用要在空間裡設定同步金鑰（只貼在空間設定，不要貼到聊天）；還沒設定好之前，她會維持原本的深藍軍裝，不會跳錯誤訊息。",
+  "version": "1.3.1",
+  "downloadUrl": "https://github.com/pk52s26pn7-arch/alice-desktop-pet/releases/download/v1.3.1/AliceDesktopPet-win-x64.zip",
+  "sha256": "c573811f1f3151606261c77adfa39bc17b304713bb59dc2885c4765a1bef0ad7",
+  "releaseNotes": "修正立即同步讀到舊造型的問題：房間換裝後按指揮台「立即同步」，桌面小銀會直接拿最新造型，不再因為 GitHub 快取還沒更新而穿著上一套。自動同步維持每分鐘檢查。你不用改任何設定，金鑰也不用重設。",
   "content": []
 }
