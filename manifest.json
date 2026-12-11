@@ -1,7 +1,7 @@
 {
-  "version": "1.3.2",
-  "downloadUrl": "https://github.com/pk52s26pn7-arch/alice-desktop-pet/releases/download/v1.3.2/AliceDesktopPet-win-x64.zip",
-  "sha256": "69420d5a34f07f7f070045b833ab301844347c87246c8fde9817cf8f68979338",
-  "releaseNotes": "同步變即時：在「小銀的空間」換衣服後，桌面小銀大約 10 秒內就會自己換成同一套造型，不用再按立即同步。修掉舊快取讓造型倒退、指揮台文字跟身上衣服對不上、人物圖停在上一套的問題。你不用改任何設定，金鑰也不用重設。",
+  "version": "1.3.3",
+  "downloadUrl": "https://github.com/pk52s26pn7-arch/alice-desktop-pet/releases/download/v1.3.3/AliceDesktopPet-win-x64.zip",
+  "sha256": "f61b951917d31a2fa562d4fb455742e45229b63d3e164f177d7e54af62fe0534",
+  "releaseNotes": "同步真的即時：修掉快取舊造型被誤判沒變、圖片失敗讓檢查變慢的問題，一般同步每 10 秒檢查＋每分鐘校正。指揮台新增選填「即時同步金鑰」，貼上跟空間同步同一把金鑰（只存在你的電腦），換裝大約 5 秒內跟上；不填也能同步。指揮台也會顯示上次同步檢查時間。",
   "content": []
 }
