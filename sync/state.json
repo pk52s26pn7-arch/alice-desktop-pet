@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "level": 14,
-  "outfitId": "navy",
-  "outfitName": "深藍軍裝",
+  "level": 13,
+  "outfitId": "black",
+  "outfitName": "暗夜戰術服",
   "accessoryId": null,
   "accessoryName": null,
-  "updatedAt": "2026-12-11T13:15:56.833Z",
-  "imageSha256": "62090e6a88eab2d1b5150841f6a72d222d515583db220bcccca4b0985a067304"
+  "updatedAt": "2026-12-11T13:16:20.944Z",
+  "imageSha256": "21787a0b680f3276beb6b01667117ef95d4f0fa27cd02d260467889c76c8ade5"
 }
