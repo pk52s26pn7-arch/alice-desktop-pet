@@ -1,10 +1,10 @@
 {
   "version": 1,
   "level": 13,
-  "outfitId": "officer",
-  "outfitName": "尉官制服",
+  "outfitId": "white",
+  "outfitName": "純白禮裝",
   "accessoryId": null,
   "accessoryName": null,
-  "updatedAt": "2026-12-11T12:58:00.939Z",
-  "imageSha256": "554767b6db85b9ef410cf38c9d58cec50759e53d375e9c2fb4aa541beedbf12a"
+  "updatedAt": "2026-12-11T13:07:57.728Z",
+  "imageSha256": "af61d233913a0555a93eb1512ff55bf81d1cb34b051f78bc33b4f848ec3e2998"
 }
