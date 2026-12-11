@@ -1,10 +1,10 @@
 {
   "version": 1,
   "level": 13,
-  "outfitId": "black",
-  "outfitName": "暗夜戰術服",
+  "outfitId": "winter",
+  "outfitName": "冬日毛呢大衣",
   "accessoryId": null,
   "accessoryName": null,
-  "updatedAt": "2026-12-11T12:51:03.380Z",
-  "imageSha256": "161a4f61793fde6949a280a4884fa70a56c643cfb9e0f8a81a8b1af79a5be648"
+  "updatedAt": "2026-12-11T12:52:18.067Z",
+  "imageSha256": "89801ce7689fb135621b4ed00dfb909e768ae4782ba981253b03dd6dd82fc227"
 }
