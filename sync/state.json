@@ -1,10 +1,10 @@
 {
   "version": 1,
   "level": 13,
-  "outfitId": "white",
-  "outfitName": "純白禮裝",
+  "outfitId": "black",
+  "outfitName": "暗夜戰術服",
   "accessoryId": null,
   "accessoryName": null,
-  "updatedAt": "2026-12-11T12:50:45.843Z",
-  "imageSha256": "917b1d960d2b446d3f4003a213c1143901f4bf1c776fe08dbfeaaeedfdddb701"
+  "updatedAt": "2026-12-11T12:51:03.380Z",
+  "imageSha256": "161a4f61793fde6949a280a4884fa70a56c643cfb9e0f8a81a8b1af79a5be648"
 }
