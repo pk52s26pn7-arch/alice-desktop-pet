@@ -3,8 +3,8 @@
   "level": 13,
   "outfitId": "white",
   "outfitName": "純白禮裝",
-  "accessoryId": "beret",
-  "accessoryName": "焦糖貝雷帽",
-  "updatedAt": "2026-12-11T12:50:41.431Z",
-  "imageSha256": "8bf788b6c74a023a4500ebf592ea0f7335c35413102485b50bb5792e62c756e6"
+  "accessoryId": null,
+  "accessoryName": null,
+  "updatedAt": "2026-12-11T12:50:45.843Z",
+  "imageSha256": "917b1d960d2b446d3f4003a213c1143901f4bf1c776fe08dbfeaaeedfdddb701"
 }
