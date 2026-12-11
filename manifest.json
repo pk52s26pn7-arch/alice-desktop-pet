@@ -1,7 +1,7 @@
 {
-  "version": "1.2.2",
-  "downloadUrl": "https://github.com/pk52s26pn7-arch/alice-desktop-pet/releases/download/v1.2.2/AliceDesktopPet-win-x64.zip",
-  "sha256": "53748beb149833a1dcfdc79cd394c02950515cd242981c951364a0a57f6d5685",
-  "releaseNotes": "指揮台不再擋住小銀了：對她按右鍵時，「小銀的指揮台」會整張開在她左邊、不跟她重疊，左邊空間不夠才改開右邊；從面板調整大小時面板也會自動重新定位。聊天視窗也變可愛了：深藍＋金色圓角風格、小銀頭像標題列、星星圓點背景、不同色對話泡泡和圓形送出鈕，功能跟以前完全一樣。",
+  "version": "1.2.3",
+  "downloadUrl": "https://github.com/pk52s26pn7-arch/alice-desktop-pet/releases/download/v1.2.3/AliceDesktopPet-win-x64.zip",
+  "sha256": "286269401e5031279b257f675eb902daa1b60e6ed3cfb9a5dd9b768dda8c0f7f",
+  "releaseNotes": "桌面聊天修好了：原本的 Gemini 模型已退役，現在改用目前可用的模型，主要模型找不到時還會自動換備援模型，你不用換金鑰。指揮台和聊天視窗的頭像也重新裁切，現在看得到小銀整張臉了。",
   "content": []
 }
