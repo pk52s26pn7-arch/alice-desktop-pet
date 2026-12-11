@@ -3,8 +3,8 @@
   "level": 13,
   "outfitId": "black",
   "outfitName": "暗夜戰術服",
-  "accessoryId": null,
-  "accessoryName": null,
-  "updatedAt": "2026-12-11T13:08:23.882Z",
-  "imageSha256": "4204b844edaa9fca68e2c2de54bd553410c3f499b5d4f947cc854478d3cb8862"
+  "accessoryId": "epaulette",
+  "accessoryName": "金穗肩章",
+  "updatedAt": "2026-12-11T13:10:37.242Z",
+  "imageSha256": "63bbfbf68f02ac6c7e3520058c48d890363e1789f5bd3f04c79663ad09eaee8f"
 }
