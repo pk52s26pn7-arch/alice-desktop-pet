@@ -1,10 +1,10 @@
 {
   "version": 1,
   "level": 13,
-  "outfitId": "navy",
-  "outfitName": "深藍軍裝",
+  "outfitId": "white",
+  "outfitName": "純白禮裝",
   "accessoryId": null,
   "accessoryName": null,
-  "updatedAt": "2026-12-11T12:55:10.102Z",
-  "imageSha256": "62090e6a88eab2d1b5150841f6a72d222d515583db220bcccca4b0985a067304"
+  "updatedAt": "2026-12-11T12:55:58.407Z",
+  "imageSha256": "af61d233913a0555a93eb1512ff55bf81d1cb34b051f78bc33b4f848ec3e2998"
 }
