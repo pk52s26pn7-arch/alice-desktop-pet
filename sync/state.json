@@ -1,10 +1,10 @@
 {
   "version": 1,
   "level": 13,
-  "outfitId": "winter",
-  "outfitName": "冬日毛呢大衣",
+  "outfitId": "navy",
+  "outfitName": "深藍軍裝",
   "accessoryId": null,
   "accessoryName": null,
-  "updatedAt": "2026-12-11T12:52:18.067Z",
-  "imageSha256": "89801ce7689fb135621b4ed00dfb909e768ae4782ba981253b03dd6dd82fc227"
+  "updatedAt": "2026-12-11T12:54:51.819Z",
+  "imageSha256": "b09927c0bf259ff3fa2e678a4c7c4c454704a2d4ed47a5a0920d7db43daa8d7a"
 }
