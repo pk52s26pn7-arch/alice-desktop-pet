@@ -1,10 +1,10 @@
 {
   "version": 1,
   "level": 14,
-  "outfitId": "black",
-  "outfitName": "暗夜戰術服",
+  "outfitId": "officer",
+  "outfitName": "尉官制服",
   "accessoryId": null,
   "accessoryName": null,
-  "updatedAt": "2026-12-11T14:39:52.754Z",
-  "imageSha256": "f631292284118b183c07dbe0fd29aa227d34554ed080ee3e8a259004560ce21c"
+  "updatedAt": "2026-12-11T14:40:21.409Z",
+  "imageSha256": "bd7351515d0e79347fb1b145b1b4f3f954ea76bf8fe2d2fdd8df6fbe3d41606c"
 }
