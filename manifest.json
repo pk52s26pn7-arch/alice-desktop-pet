@@ -1,7 +1,7 @@
 {
-  "version": "1.3.4",
-  "downloadUrl": "https://github.com/pk52s26pn7-arch/alice-desktop-pet/releases/download/v1.3.4/AliceDesktopPet-win-x64.zip",
-  "sha256": "ebc3616a29a370922add1c4fc25032fcb16dcffd2a580e19cbbff794b6699b5e",
-  "releaseNotes": "對話泡泡不再截字；指揮台「跟我說句話」改成「音樂」，點開就能播放/暫停/切歌控制 Spotify（不用金鑰）；自動更新更穩，失敗會說明原因。",
+  "version": "1.3.5",
+  "downloadUrl": "https://github.com/pk52s26pn7-arch/alice-desktop-pet/releases/download/v1.3.5/AliceDesktopPet-win-x64.zip",
+  "sha256": "a2a9950cb51810c6bc91c3782e82b7e7370267e3d18f8e3733a62fda311dd1b7",
+  "releaseNotes": "音樂面板變好看：深藍金標題列＋小銀頭像，正在播放的歌名、歌手、專輯直接顯示，進度條即時走還能點拖跳轉，播放鈕依狀態切換播放/暫停。用 Windows 系統媒體資訊讀 Spotify，不需金鑰，歌名進度只在本機顯示。",
   "content": []
 }
