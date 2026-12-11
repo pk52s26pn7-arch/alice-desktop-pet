@@ -1,7 +1,7 @@
 {
-  "version": "1.3.3",
-  "downloadUrl": "https://github.com/pk52s26pn7-arch/alice-desktop-pet/releases/download/v1.3.3/AliceDesktopPet-win-x64.zip",
-  "sha256": "f61b951917d31a2fa562d4fb455742e45229b63d3e164f177d7e54af62fe0534",
-  "releaseNotes": "同步真的即時：修掉快取舊造型被誤判沒變、圖片失敗讓檢查變慢的問題，一般同步每 10 秒檢查＋每分鐘校正。指揮台新增選填「即時同步金鑰」，貼上跟空間同步同一把金鑰（只存在你的電腦），換裝大約 5 秒內跟上；不填也能同步。指揮台也會顯示上次同步檢查時間。",
+  "version": "1.3.4",
+  "downloadUrl": "https://github.com/pk52s26pn7-arch/alice-desktop-pet/releases/download/v1.3.4/AliceDesktopPet-win-x64.zip",
+  "sha256": "ebc3616a29a370922add1c4fc25032fcb16dcffd2a580e19cbbff794b6699b5e",
+  "releaseNotes": "對話泡泡不再截字；指揮台「跟我說句話」改成「音樂」，點開就能播放/暫停/切歌控制 Spotify（不用金鑰）；自動更新更穩，失敗會說明原因。",
   "content": []
 }
