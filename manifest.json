@@ -1,7 +1,7 @@
 {
-  "version": "1.2.3",
-  "downloadUrl": "https://github.com/pk52s26pn7-arch/alice-desktop-pet/releases/download/v1.2.3/AliceDesktopPet-win-x64.zip",
-  "sha256": "286269401e5031279b257f675eb902daa1b60e6ed3cfb9a5dd9b768dda8c0f7f",
-  "releaseNotes": "桌面聊天修好了：原本的 Gemini 模型已退役，現在改用目前可用的模型，主要模型找不到時還會自動換備援模型，你不用換金鑰。指揮台和聊天視窗的頭像也重新裁切，現在看得到小銀整張臉了。",
+  "version": "1.3.0",
+  "downloadUrl": "https://github.com/pk52s26pn7-arch/alice-desktop-pet/releases/download/v1.3.0/AliceDesktopPet-win-x64.zip",
+  "sha256": "1bcf83f21f99b31b776f542bf9f2d15c0972e53cf0b823db8355a998d166d8d9",
+  "releaseNotes": "桌面小銀跟房間連起來了：在「小銀的空間」換衣服、戴配件或升級，桌面上的她大約一分鐘內就會換成同一套造型，也可以從指揮台按「立即同步」馬上換。指揮台和聊天視窗會顯示她的等級與穿著，聊天時她也知道自己穿什麼。第一次使用要在空間裡設定同步金鑰（只貼在空間設定，不要貼到聊天）；還沒設定好之前，她會維持原本的深藍軍裝，不會跳錯誤訊息。",
   "content": []
 }
