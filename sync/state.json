@@ -1,10 +1,10 @@
 {
   "version": 1,
   "level": 14,
-  "outfitId": "field",
-  "outfitName": "野戰作戰服",
+  "outfitId": "navy",
+  "outfitName": "深藍軍裝",
   "accessoryId": null,
   "accessoryName": null,
-  "updatedAt": "2026-12-11T13:21:06.112Z",
-  "imageSha256": "b10e98f1043d45bdfee86030267dbb6769d1445c75f1d9e4680a75d34e6972c9"
+  "updatedAt": "2026-12-11T13:26:09.057Z",
+  "imageSha256": "62090e6a88eab2d1b5150841f6a72d222d515583db220bcccca4b0985a067304"
 }
