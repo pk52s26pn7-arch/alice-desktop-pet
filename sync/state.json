@@ -1,10 +1,10 @@
 {
   "version": 1,
   "level": 14,
-  "outfitId": "white",
-  "outfitName": "純白禮裝",
+  "outfitId": "red",
+  "outfitName": "緋紅慶典裝",
   "accessoryId": null,
   "accessoryName": null,
-  "updatedAt": "2026-12-11T13:37:55.504Z",
-  "imageSha256": "af61d233913a0555a93eb1512ff55bf81d1cb34b051f78bc33b4f848ec3e2998"
+  "updatedAt": "2026-12-11T13:43:37.222Z",
+  "imageSha256": "b99e9a616646748413dcb69eda7345c2099727404cdd635924afcf42299c785e"
 }
