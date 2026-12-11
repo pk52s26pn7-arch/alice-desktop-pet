@@ -1,10 +1,10 @@
 {
   "version": 1,
   "level": 14,
-  "outfitId": "officer",
-  "outfitName": "尉官制服",
+  "outfitId": "field",
+  "outfitName": "野戰作戰服",
   "accessoryId": null,
   "accessoryName": null,
-  "updatedAt": "2026-12-11T13:19:13.410Z",
-  "imageSha256": "554767b6db85b9ef410cf38c9d58cec50759e53d375e9c2fb4aa541beedbf12a"
+  "updatedAt": "2026-12-11T13:21:06.112Z",
+  "imageSha256": "b10e98f1043d45bdfee86030267dbb6769d1445c75f1d9e4680a75d34e6972c9"
 }
