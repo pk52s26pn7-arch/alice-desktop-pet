@@ -1,10 +1,10 @@
 {
   "version": 1,
   "level": 16,
-  "outfitId": "white",
-  "outfitName": "純白禮裝",
+  "outfitId": "star",
+  "outfitName": "星空指揮官",
   "accessoryId": null,
   "accessoryName": null,
-  "updatedAt": "2026-12-16T09:26:30.547Z",
-  "imageSha256": "a299c6d14b086a4085fe9dc6fcbe0bfcc5a60fe2846fcb82156bbd1a2f5f4673"
+  "updatedAt": "2026-12-16T09:26:35.924Z",
+  "imageSha256": "4ece15ff8cad929ffb9dba68a5b2933f4ab3a38c4704dd59b2514007b56bf9c6"
 }
